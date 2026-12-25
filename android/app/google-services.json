@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "164427214679",
+    "project_id": "mon-sirh",
+    "storage_bucket": "mon-sirh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164427214679:android:0aa00329ff1880672e1812",
+        "android_client_info": {
+          "package_name": "com.example.mon_sirh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArRo3dNWQLtRhk-0r27j-JfRPVl_0R53E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
